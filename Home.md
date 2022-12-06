@@ -19,4 +19,4 @@
 
 # Een idee uitwerken (convergeren)
 
-![20221205_133800](https://user-images.githubusercontent.com/112861614/205932708-a9c1f6b3-9a8c-46b5-abfe-9bb081987eba.jpg)
+![20221206_152900](https://user-images.githubusercontent.com/112861614/205938895-a939bdf3-894b-4c83-9588-1d55e100116f.jpg)
