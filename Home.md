@@ -1,6 +1,9 @@
 # Inhoudsopgave
 
-* 
+* [Verzamelen van informatie voor jouw praatplaat](https://github.com/tom-2810/look-and-feel-schets-je-ontwikkeling/wiki#verzamelen-van-informatie-voor-jouw-praatplaat)
+* [Structureren](https://github.com/tom-2810/look-and-feel-schets-je-ontwikkeling/wiki#structureren)
+* [Meerdere ideeën schetsen (divergeren)](https://github.com/tom-2810/look-and-feel-schets-je-ontwikkeling/wiki#meerdere-idee%C3%ABn-schetsen-divergeren)
+* [Een idee uitwerken (convergeren)](https://github.com/tom-2810/look-and-feel-schets-je-ontwikkeling/wiki#een-idee-uitwerken-convergeren)
 
 # Verzamelen van informatie voor jouw praatplaat
 
