@@ -7,16 +7,18 @@
 
 # Verzamelen van informatie voor jouw praatplaat
 
-![20221206_145100](https://user-images.githubusercontent.com/112861614/205932446-2fa0af1d-195f-4dce-aa0a-2d1bbca7999a.jpg)
+<img src="https://user-images.githubusercontent.com/112861614/205932446-2fa0af1d-195f-4dce-aa0a-2d1bbca7999a.jpg" width="700">
 
 # Structureren
 
-![20221206_145533](https://user-images.githubusercontent.com/112861614/205932576-fddf7144-a451-4b4b-a3db-951c46feca83.jpg)
+<img src="https://user-images.githubusercontent.com/112861614/205932576-fddf7144-a451-4b4b-a3db-951c46feca83.jpg" width="700">
 
 # Meerdere ideeën schetsen (divergeren)
 
-![20221206_144942](https://user-images.githubusercontent.com/112861614/205932625-f8c26a6e-cebf-4236-bb1e-7a528cdb2e32.jpg)
+<img src="https://user-images.githubusercontent.com/112861614/206143748-951277dd-e11b-420c-a851-b5808fa63138.jpg" width="420">
+
+<img src="https://user-images.githubusercontent.com/112861614/206143780-1e5f6b4a-82bd-49d7-85cf-ab8976e4e31f.jpg" width="420">
 
 # Een idee uitwerken (convergeren)
 
-![20221206_152900](https://user-images.githubusercontent.com/112861614/205938895-a939bdf3-894b-4c83-9588-1d55e100116f.jpg)
+<img src="https://user-images.githubusercontent.com/112861614/205938895-a939bdf3-894b-4c83-9588-1d55e100116f.jpg" width="700">
